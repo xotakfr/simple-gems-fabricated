@@ -17,6 +17,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.levelgen.GenerationStep;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -35,8 +36,8 @@ public class SimpleGems implements ModInitializer {
 	// Ruby toolset
 
 	// Ore generation
-	public static final ResourceKey<PlacedFeature> RUBY_ORE_PLACED_KEY = ResourceKey.create(Registries.PLACED_FEATURE, Identifier.fromNamespaceAndPath(MOD_ID, "ruby_ore"));
-	public static final ResourceKey<PlacedFeature> SAPPHIRE_ORE_PLACED_KEY = ResourceKey.create(Registries.PLACED_FEATURE, Identifier.fromNamespaceAndPath(MOD_ID, "sapphire_ore"));
+	public static final ResourceKey<Feature> RUBY_ORE_PLACED_KEY = ResourceKey.create(Registries.FEATURE, Identifier.fromNamespaceAndPath(MOD_ID, "ruby_ore"));
+	public static final ResourceKey<Feature> SAPPHIRE_ORE_PLACED_KEY = ResourceKey.create(Registries.FEATURE, Identifier.fromNamespaceAndPath(MOD_ID, "sapphire_ore"));
 
 
 	public static final CreativeModeTab ITEM_GROUP = FabricCreativeModeTab.builder()

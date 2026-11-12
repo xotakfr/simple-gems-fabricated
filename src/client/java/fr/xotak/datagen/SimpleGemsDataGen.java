@@ -12,7 +12,7 @@ public class SimpleGemsDataGen implements DataGeneratorEntrypoint {
         pack.addProvider(SimpleGemsItemTagGenerator::new);
         pack.addProvider(SimpleGemsBlockTagGenerator::new);
         pack.addProvider(SimpleGemsLootTableGenerator::new);
-        pack.addProvider(SimpleGemsRecipeDataGenerator::new);
+        //pack.addProvider(SimpleGemsRecipeDataGenerator::new);
         pack.addProvider(SimpleGemsModelGenerator::new);
     }
 }
