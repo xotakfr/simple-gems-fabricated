@@ -108,6 +108,6 @@ public class SimpleGems implements ModInitializer {
 
 		//Ore Gen
 		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, SimpleGemsPlacedFeatures.RUBY_ORE_PLACED_KEY);
-		//BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, SAPPHIRE_ORE_PLACED_KEY);
+		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, SimpleGemsPlacedFeatures.SAPPHIRE_ORE_PLACED_KEY);
 	}
 }

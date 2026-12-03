@@ -2,6 +2,7 @@ package fr.xotak.worldgen;
 
 import fr.xotak.SimpleGems;
 import fr.xotak.items.RubyToolSet;
+import fr.xotak.items.SapphireToolSet;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
 import net.minecraft.resources.Identifier;
@@ -35,9 +36,18 @@ public class SimpleGemsFeatures {
                 BlockReplacement.replace(deepslateReplacableRule, RubyToolSet.RUBY_ORE.defaultBlockState())
         );
 
+        List<BlockReplacement> sapphireOreConfig = List.of(
+                BlockReplacement.replace(deepslateReplacableRule, SapphireToolSet.SAPPHIRE_ORE.defaultBlockState())
+        );
+
         context.register(
                 RUBY_ORE_VEIN_FEATURE_KEY,
                 new OreFeature(rubyOreConfig, 3, 0.5f)
+        );
+
+        context.register(
+                SAPPHIRE_ORE_VEIN_FEATURE_KEY,
+                new OreFeature(sapphireOreConfig, 3, 0.5f)
         );
 
     }
