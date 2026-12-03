@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:ruby_boots"
+        "recipes": "simple_gems:ruby_boots"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

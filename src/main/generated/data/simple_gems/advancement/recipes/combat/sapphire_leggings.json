@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:sapphire_leggings"
+        "recipes": "simple_gems:sapphire_leggings"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

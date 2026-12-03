@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:sapphire_from_blasting_sapphire_ore"
+        "recipes": "simple_gems:sapphire_from_blasting_sapphire_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

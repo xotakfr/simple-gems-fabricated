@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:ruby_leggings"
+        "recipes": "simple_gems:ruby_leggings"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
