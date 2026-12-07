@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:ruby_sword"
+        "recipes": "simple_gems:ruby_sword"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

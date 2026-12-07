@@ -4,6 +4,7 @@ import fr.xotak.items.EmeraldToolSet;
 import fr.xotak.items.SapphireToolSet;
 import fr.xotak.util.events.ServerEntityEventHandler;
 import fr.xotak.util.events.UseItemCallbackHandler;
+import fr.xotak.worldgen.SimpleGemsPlacedFeatures;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.biome.v1.BiomeModifications;
 import net.fabricmc.fabric.api.biome.v1.BiomeSelectors;
@@ -17,6 +18,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.levelgen.GenerationStep;
+import net.minecraft.world.level.levelgen.feature.Feature;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -31,13 +33,6 @@ public class SimpleGems implements ModInitializer {
 	// It is considered best practice to use your mod id as the logger's name.
 	// That way, it's clear which mod wrote info, warnings, and errors.
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
-
-	// Ruby toolset
-
-	// Ore generation
-	public static final ResourceKey<PlacedFeature> RUBY_ORE_PLACED_KEY = ResourceKey.create(Registries.PLACED_FEATURE, Identifier.fromNamespaceAndPath(MOD_ID, "ruby_ore"));
-	public static final ResourceKey<PlacedFeature> SAPPHIRE_ORE_PLACED_KEY = ResourceKey.create(Registries.PLACED_FEATURE, Identifier.fromNamespaceAndPath(MOD_ID, "sapphire_ore"));
-
 
 	public static final CreativeModeTab ITEM_GROUP = FabricCreativeModeTab.builder()
 			.icon(() -> new ItemStack(RubyToolSet.RUBY_ITEM))
@@ -112,7 +107,7 @@ public class SimpleGems implements ModInitializer {
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath(MOD_ID, "simple_gems"), ITEM_GROUP);
 
 		//Ore Gen
-		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, RUBY_ORE_PLACED_KEY);
-		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, SAPPHIRE_ORE_PLACED_KEY);
+		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, SimpleGemsPlacedFeatures.RUBY_ORE_PLACED_KEY);
+		BiomeModifications.addFeature(BiomeSelectors.foundInOverworld(), GenerationStep.Decoration.UNDERGROUND_ORES, SimpleGemsPlacedFeatures.SAPPHIRE_ORE_PLACED_KEY);
 	}
 }

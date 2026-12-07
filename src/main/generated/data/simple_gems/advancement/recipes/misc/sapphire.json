@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:sapphire"
+        "recipes": "simple_gems:sapphire"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

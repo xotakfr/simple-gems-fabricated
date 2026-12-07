@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "simple_gems:ruby_from_smelting_ruby_ore"
+        "recipes": "simple_gems:ruby_from_smelting_ruby_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
